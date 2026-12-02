@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: исследование принципов работы NAT",
     "shortName": "lab-6.2.7",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цели лабораторной работы:\r\r* Изучить работу NAT во внутренней сети.\r* Изучить работу NAT в сети Интернет.",
     "difficulty": 1,
     "duration": "PT0H15M",
