@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: синхронизация времени с помощью NTP",
     "shortName": "lab-10.3.4",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: отработка навыков, необходимых для настройки и проверки работы протокола NTP.",
     "difficulty": 1,
     "duration": "PT0H30M",

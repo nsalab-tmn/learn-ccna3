@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: управление метриками и таймерами OSPF",
     "shortName": "lab-2.4.11",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цели лабораторной работы:\r\r* Изменить настройки OSPF по умолчанию.\r* Проверить доступность и работу маршрутизации.",
     "difficulty": 1,
     "duration": "PT0H17M",

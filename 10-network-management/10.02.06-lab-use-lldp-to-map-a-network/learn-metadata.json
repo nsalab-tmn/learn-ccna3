@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: поиск соседних сетевых устройств с помощью LLDP",
     "shortName": "lab-10.2.6",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: создать карту сети с помощью LLDP и удаленного доступа по протоколу SSH.",
     "difficulty": 1,
     "duration": "PT0H30M",

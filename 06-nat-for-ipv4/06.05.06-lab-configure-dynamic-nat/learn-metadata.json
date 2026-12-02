@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: настройка динамической трансляции IPv4-адресов",
     "shortName": "lab-6.5.6",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цели лабораторной работы:\r\r* Настроить динамическое преобразование NAT.\r* Проверить реализацию NAT.",
     "difficulty": 1,
     "duration": "PT0H30M",
